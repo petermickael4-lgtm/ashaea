@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقعي التفاعلي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- الحاوية الأساسية للموبايل -->
+    <main class="mobile-app">
+        
+        <header class="app-header">
+            <h1>نشاط القبطي(اشعياء)</h1>
+        </header>
+
+        <!-- قسم الفيديو -->
+         <!-- قسم الفيديو -->
+        <section class="card">
+            <!-- خلينا الحاوية دي متجاوبة عشان الفيديو يصغر ويكبر مع الموبايل -->
+            <div class="video-container" style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+                
+                <!-- ده كود اليوتيوب بتاعك بعد ما ظبطنا مقاساته للموبايل -->
+                <iframe 
+                    src="https://www.youtube.com/embed/BvDBprXXT-g?si=hWvSZvj2Xt9wM8k_"
+                    title="YouTube video player" 
+                    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border-radius: 15px;"
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    referrerpolicy="strict-origin-when-cross-origin" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+        <!-- قسم المعلومات 1 -->
+        <section class="card info-section">
+            <h2>معلومات سريعة </h2>
+            <p>ومعنى الاسم "الرب يخلص" وهو النبي العظيم الذي تنبأ في يهوذا في أيام عزيا ويوثام وآحاز وحزقيا - ملوك يهوذا. ويرجّح أنه عاش إلى أن جاوز الثمانين من العمر، وامتدت مدة قيامه بالعمل النبوي إلى ما يزيد عن الستين عامًا . وكان اسم أبيه "آموص" (أش 1: 1) ويقول التقليد العبري أن آموص هذا كان أخ أمصيا ملك يهوذا.</p>
+        </section>
+
+        <!-- قسم المعلومات 2 -->
+        <section class="card info-section">
+            <h2> قصةاشعياء</h2>
+            <p>كان أشعياء نبيًا عظيمًا ذو ثقافة عالية في أورشليم، ودعي للنبوة برؤياه السامية في سنة وفاة الملك عزيا.
+
+دعيت زوجته بـ "النبيّة" وكان له ولدان يحملان اسمين رمزيين ("شآر يشوب" و"مهير شلال حاش بز").
+
+حذّر الملك آحاز من الغزو الآشوري، وحين رفض آحاز تعاليمه سلّم رسالته لتلاميذه واختفى لفترة.
+
+سانده الملك حزقيا فتنبأ بشفائه من المرض، وحذّره مستقبلياً من السبي البابلي لكنوز يهوذا ورجالها.
+
+عارض التحالف مع مصر ضد آشور بسلوكه حافياً بثياب أسرى، وتنبأ بإنقاذ أورشليم وهلاك جيش سنحاريب.
+
+يذكر التقليد استشهاده منشوراً بالمنشار أمرًا من الملك منسى، وأُشير لقصته في الرسالة إلى العبرانيين.
+
+تميز بأعلى أسلوب أدبي ولغوي في العهد القديم، وكان مصلحاً اجتماعيًا يوبخ الشعب على الظلم والرشوة.
+
+امتلك بصيرة سياسية ولاهوتية فريدة؛ فتنبأ بسقوط دمشق والسامرة، وركز على قداسة الله ("قدوس إسرائيل").
+
+لُقب بـ "النبي الإنجيلي" لكثرة نبواته عن المسيا وخلاصه، ويُعد سفره الأكثر اقتباساً في العهد الجديد.</p>
+        </section>
+
+        <!-- قسم الأسئلة (الكويز) -->
+        <section class="card quiz-section">
+            <h2>اختبر معلوماتك</h2>
+            <form id="quiz-form">
+                
+                <!-- السؤال الأول -->
+                <div class="question-block">
+                    <p class="question-title">1. السؤال الأول:متى رأى أشعياء النبي رؤياه الشهيرة التي شاهد فيها الرب على عرشٍ عالٍ والسرافيم يسبحون قائلين "قدوس قدوس قدوس"؟</p>
+                    <label><input type="radio" name="q1" value="a">في سنة وفاة الملك عزيا</label>
+                    <label><input type="radio" name="q1" value="b"> في سنة وفاة الملك حزقيا</label>
+                    <label><input type="radio" name="q1" value="c"> أثناء العودة من السبي البابلي</label>
+                </div>
+
+                <!-- السؤال الثاني -->
+                <div class="question-block">
+                    <p class="question-title">2. السؤال الثاني:ما هي النبوءة الشهيرة التي قدمها أشعياء النبي للملك آحاز عن ميلاد المسيح (أشعياء 7: 14)؟</p>
+                    <label><input type="radio" name="q2" value="a">"يولد لكم اليوم في مدينة داود مخلص"</label>
+                    <label><input type="radio" name="q2" value="b">"ها العذراء تحبل وتلد ابناً وتدعو اسمه عمانوئيل"</label>
+                    <label><input type="radio" name="q2" value="c"> "يخرج كوكب من يعقوب ويقوم قضيب من إسرائيل"</label>
+                </div>
+
+                <!-- السؤال الثالث -->
+                <div class="question-block">
+                    <p class="question-title">3. السؤال الثالث:من هو الملك الصالح الذي مرض للموت فصلى للرب، فأرسل الله إليه أشعياء ليبشره بأنه سيمد في عمره 15 سنة؟</p>
+                    <label><input type="radio" name="q3" value="a"> الملك يوشيا</label>
+                    <label><input type="radio" name="q3" value="b">الملك حزقيا</label>
+                    <label><input type="radio" name="q3" value="c">الملك سليمان</label>
+                </div>
+
+                <button type="submit" class="submit-btn">تأكيد الإجابات</button>
+            </form>
+            
+            <!-- هنا ستظهر النتيجة (برافو أو حاول تاني) -->
+            <div id="quiz-result" class="result-box"></div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
